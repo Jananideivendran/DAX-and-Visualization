@@ -52,6 +52,12 @@ Data Visualizations
 
 10	Order Count Analysis by State – Funnel Chart	Category/Group: State; Values: Order Count
 
+# Dash board
+<img width="1317" height="738" alt="Screenshot 2026-12-02 163140" src="https://github.com/user-attachments/assets/91d71cae-7e4b-4818-b86d-d4ddf3617832" />
+
+
+
+
 
 Conclusion
 This project applies DAX calculated columns and measures to an e-commerce sales dataset and presents the results through interactive Power BI visualizations. The report supports analysis of sales trends, profitability, order counts, target achievement, product performance, and geographic distribution. The goal is to turn the dataset into clear, accurate, and actionable business insights.
