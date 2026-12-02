@@ -17,27 +17,39 @@ The data transformation and data-modeling steps, including table relationships, 
 
 1. Calculated Columns
     Combined Category and Sub-Category column to create calculated column named Category Type  in Order Details table
+
     Created a calculated column named Revenue per Order in  Order Details table using Amount and Quantity columns.
+
    Classified each row  as "Above average", "Below Average" by comparing its Amount with the overall average Amount in Order Details table
 
-2. Measures
-Order Count= Counts unique Order IDs, so an order with multiple detail rows is counted once.
-Average Profit in Delhi
-YTD Sales
+3. Measures
 
-Used  a dedicated Calendar table with a continuous date column, mark it as the date table, and create an active relationship to the order date.
+Order Count= Counts unique Order IDs, so an order with multiple detail rows is counted once.
+
+Average Profit in Delhi
+
+YTD Sales Used  a dedicated Calendar table with a continuous date column, mark it as the date table, and create an active relationship to the order date.
 
 Data Visualizations
 
 1	Sales Target Achievement by Category – Clustered Column Chart	Axis: Category; Values: Total Sales and Total Sales Target
+
 2	Max Profit Margin by Sub-Category – Donut Chart	Legend: Sub-Category; Values: Max Profit Margin
+
 3	Monthly Sales Trend – Line Chart	X-axis: Calendar Month/Year; Y-axis: Total Sales
+
 4	Profit and Quantity by Sub-Category – Scatter Chart	Details: Sub-Category; X-axis: Quantity; Y-axis: Profit
-5	Total Sales Amount and Target – Cards	Card 1: Total Sales; Card 2: Total Sales Target
+
+5	Total Sales Amount and Target – Cards	Card 1: Total Sales; Card 2: Total Sales 
+
 6	Minimum Target by Segment – Multi-row Card	Category/Segment and Minimum Target
+
 7	Sales Performance Matrix	Rows: Category; Columns: Month/Year; Values: Total Sales and Total Sales Target
+
 8	Geographic Sales Analysis – Map	Location: City; Size or color: Total Sales
+
 9	Sales Distribution by Sub-Category – Treemap	Group: Sub-Category; Values: Total Sales
+
 10	Order Count Analysis by State – Funnel Chart	Category/Group: State; Values: Order Count
 
 
