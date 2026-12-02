@@ -5,7 +5,7 @@ This project uses Power BI and DAX to analyze an e-commerce business dataset. It
 # Dataset Description
 The project contains three datasets/tables:
 Dataset	Attributes
-# List of Orders-	Order ID, Order Date, Customer Name, City, State, Category, Amount, Profit
+## List of Orders-	Order ID, Order Date, Customer Name, City, State, Category, Amount, Profit
 # Order Details-	Order ID, Category, Sub-Category, Quantity, Amount, Profit
 # Sales Target-	Category, Month of Order Date, Target
 
